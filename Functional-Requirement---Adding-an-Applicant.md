@@ -1,0 +1,1 @@
+This function requirement adds a an applicant into a database from the already existing student table. This table(student) has a column dubbed is_applicant which is set to false by default. for any student who has been approved to be an irc applicant, the students is_applicant column is set to true to minimise work and with this is set aside from all other non applicants.
