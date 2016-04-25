@@ -1,4 +1,4 @@
-##    Edit User
+##    Login
 Joe Kaburia
 
 One has to login in order to access the IRB application. Admins, Reviewers and Applicants have to login. 
